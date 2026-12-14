@@ -57,3 +57,7 @@ src/
 
 - `validation.test.js` – unit tests for phone validation, mock login and search filtering
 - `LoginPage.test.jsx` – component tests for empty input, missing country code, and successful login redirect
+## Author
+
+Sadia Manzoor
+GitHub: https://github.com/sadiamanzoorqureshi786-ctrl
